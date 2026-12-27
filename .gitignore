@@ -1,0 +1,12 @@
+unknown_inputs.txt
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+secrets.h
+*.pyc
+.pytest_cache/
+*.sqlite3
+Thumbs.db
+.DS_Store
