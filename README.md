@@ -1,24 +1,23 @@
 # AI Chatbot
 
-[Exemple din prezentări](Exemple%20din%20prezentari/README.md)
+Am construit un chatbot de terminal care recunoaște saluturile și formulele de rămas-bun în engleză. Clasificatorul folosește frecvența cuvintelor pentru a alege intenția.
 
-Versiunea adaptată tratează mesajele complet necunoscute și ieșirea din terminal. Fragmentul complet al lecției 33 se află în code.txt.
+```mermaid
+flowchart LR
+    A["Text"] --> B["CountVectorizer"] --> C["MultinomialNB"] --> D["Răspuns"]
+```
 
-## Referințe didactice
+## Configurare și utilizare
 
-- Python 3.0 Lesson32 RO.pptx • slide-uri 3, 7, 8, 10, 11
-- Python 3.0 Lesson33 RO.pptx • slide-uri 3, 14
+Încearcă `hello`, `goodbye` și `exit`. Am separat expresiile de antrenare și răspunsurile în `intents.json`. Mesajele necunoscute ajung în `unknown_inputs.txt` pentru analiză.
 
-
-Exemplu CLI bazat pe `CountVectorizer` și `MultinomialNB`. Modelul clasifică textul și alege un răspuns predefinit. Codul provine din `code.txt` (Python Middle, semestrul 2, lecția 33), iar setul demonstrativ are cele două intenții din slide-ul 3 al lecției 32.
+Într-un mediu virtual Python 3.12, din directorul proiectului, rulează
 
 ```sh
 python -m pip install -r requirements.txt
 python chatbot.py
 ```
 
-Încearcă `hello`, `goodbye` și `exit`. Implementarea de curs poate scrie intrările neclasificate în `unknown_inputs.txt`. Cele două intenții ilustrează fluxul de clasificare. Pentru portofoliu, adaugă exemple proprii, un set separat de evaluare și rezultate măsurabile.
-
 ## Verificare
 
-Antrenare și predicții verificate pentru salut și vocabular necunoscut. Testele au fost făcute fără dispozitive fizice.
+Antrenare și predicții verificate pentru salut și vocabular necunoscut.
